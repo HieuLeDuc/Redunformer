@@ -1,0 +1,9 @@
+{
+  "model_name": "gpt2",
+  "dataset": "wikitext-2-raw-v1",
+  "max_length": 1024,
+  "stride": 512,
+  "max_windows": 100,
+  "max_tokens_cka": 4096,
+  "seed": 42
+}
